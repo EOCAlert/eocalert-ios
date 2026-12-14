@@ -1,0 +1,16 @@
+// Your municipality's values. Copy this file to Local.xcconfig, in this same
+// folder, and edit the copy. Git ignores the copy, so keep a backup of it.
+// Delete any line you don't need: Defaults.xcconfig fills in the rest.
+
+// Your site's name only, without https://
+EOCALERT_HOST = alerts.yourmunicipality.example
+
+// The app is called EOCAlert unless you change it here. Keep it short, about
+// 10 characters, such as "VC EOC": iPhones cut off longer names under the icon.
+// APP_NAME = EOCAlert
+
+// Usually your domain name backwards. Never change it once the app is on phones.
+BUNDLE_ID = example.yourmunicipality.eocalert
+
+// Your Apple team's ID: 10 letters and digits, at developer.apple.com/account
+// DEVELOPMENT_TEAM =
