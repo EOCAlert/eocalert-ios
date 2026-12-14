@@ -13,8 +13,8 @@ final class Browser: NSObject {
         case splash, page, offline
     }
 
-    /// Signed-out operators come back to the home screen. Matches the site's
-    /// two-hour sign-out.
+    /// After this long away, start again from the home screen instead of showing an
+    /// old page. The site alone decides who is signed out.
     static let longAbsence: TimeInterval = 2 * 60 * 60
 
     /// Tells the site it's shown in the app, and which version. Information
@@ -30,6 +30,8 @@ final class Browser: NSObject {
 
     @ObservationIgnored private(set) var site: Site?
     @ObservationIgnored private var leftAt: Date?
+    /// The one thing being waited for: see `after`.
+    @ObservationIgnored private var timer: Task<Void, Never>?
     /// The page that couldn't be opened, for "Try again".
     @ObservationIgnored private var failedURL: URL?
 
@@ -81,14 +83,31 @@ final class Browser: NSObject {
 
     private func load(_ url: URL) {
         webView.load(URLRequest(url: url, timeoutInterval: 15))
+        // Whatever goes wrong, never leave the splash up forever.
+        after(seconds: 20) {
+            guard self.screen == .splash else { return }
+            self.webView.stopLoading()
+            self.couldNotOpen(url)
+        }
     }
 
-    private func showPage() {
+    /// Runs `action` later, unless something newer happens first.
+    private func after(seconds: Double, _ action: @escaping () -> Void) {
+        timer?.cancel()
+        timer = Task {
+            try? await Task.sleep(for: .seconds(seconds))
+            if !Task.isCancelled { action() }
+        }
+    }
+
+    func showPage() {
+        timer?.cancel()
         failedURL = nil
         screen = .page
     }
 
-    private func couldNotOpen(_ url: URL?) {
+    func couldNotOpen(_ url: URL?) {
+        timer?.cancel()
         if screen == .page {
             // Keep the page, and anything typed in it, but never fail silently:
             // the person must know that what they just did may not have worked.
@@ -101,9 +120,19 @@ final class Browser: NSObject {
 
     private func navigationFailed(_ error: any Error) {
         let error = error as NSError
-        // Cancelled: the person, or a newer page, stopped it. Nothing failed.
-        guard error.domain == NSURLErrorDomain, error.code != NSURLErrorCancelled else { return }
+        // Stopped by the person, by a newer page, or by this app: nothing failed.
+        let isCancelled = error.domain == NSURLErrorDomain && error.code == NSURLErrorCancelled
+        let isInterrupted = error.domain == "WebKitErrorDomain" && error.code == 102
+        guard !isCancelled, !isInterrupted else { return }
         couldNotOpen(error.userInfo[NSURLErrorFailingURLErrorKey] as? URL)
+    }
+
+    private func open(_ url: URL, in destination: LinkDestination) {
+        switch destination {
+        case .app: webView.load(URLRequest(url: url))
+        case .sheet: openInSheet(url)
+        case .otherApp: UIApplication.shared.open(url)
+        }
     }
 
     /// Opens another site in a sheet over the app; closing it returns to the same page.
@@ -119,14 +148,9 @@ extension Browser: WKNavigationDelegate {
         _ webView: WKWebView, decidePolicyFor action: WKNavigationAction
     ) async -> WKNavigationActionPolicy {
         guard let site, let url = action.request.url else { return .cancel }
-        switch LinkDestination(action, from: webView.url, site: site) {
-        case .app:
-            return .allow
-        case .sheet:
-            openInSheet(url)
-        case .otherApp:
-            await UIApplication.shared.open(url)
-        }
+        let destination = LinkDestination(action, from: webView.url, site: site)
+        if destination == .app { return .allow }
+        open(url, in: destination)
         return .cancel
     }
 
@@ -144,10 +168,7 @@ extension Browser: WKNavigationDelegate {
     func webView(_ webView: WKWebView, didCommit navigation: WKNavigation!) {
         // The page has started to arrive. If part of it hangs, show what there is
         // instead of waiting for didFinish.
-        Task {
-            try? await Task.sleep(for: .seconds(5))
-            if webView.isLoading { showPage() }
-        }
+        after(seconds: 5) { self.showPage() }
     }
 
     func webView(_ webView: WKWebView, didFinish navigation: WKNavigation!) {
@@ -176,13 +197,14 @@ extension Browser: WKNavigationDelegate {
 }
 
 extension Browser: WKUIDelegate {
-    /// Links that ask for a new window: there's only one, so use it.
+    /// A page asked for a new window, but the app has only one. Pages can do this
+    /// without a link, so decidePolicyFor may not have seen it.
     func webView(
         _ webView: WKWebView, createWebViewWith configuration: WKWebViewConfiguration,
         for action: WKNavigationAction, windowFeatures: WKWindowFeatures
     ) -> WKWebView? {
-        // Links to other sites were already sent elsewhere by decidePolicyFor.
-        webView.load(action.request)
+        guard let site, let url = action.request.url else { return nil }
+        open(url, in: LinkDestination(url, site: site, fromSite: site.contains(webView.url), isTapped: true))
         return nil
     }
 }

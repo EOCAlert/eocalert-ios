@@ -19,7 +19,9 @@ struct SplashView: View {
                         ProgressView()
                             .opacity(showsProgress ? 1 : 0)
                     }
-                    .fixedSize()
+                    .multilineTextAlignment(.center)
+                    .frame(width: 280)
+                    .fixedSize(horizontal: false, vertical: true)
                     .offset(y: 112)  // just below the 96-point logo
                 }
         }
