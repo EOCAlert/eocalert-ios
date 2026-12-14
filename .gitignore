@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# This municipality's own values (copy Config/Local.xcconfig.example)
+Config/Local.xcconfig
+
+# Xcode build output
+DerivedData/
+build/
+
+# Per-user Xcode state (window layout, breakpoints, personal schemes)
+*.xcuserstate
+xcuserdata/
+
+# Release artifacts
+*.ipa
+*.dSYM
+*.dSYM.zip
+*.xcarchive
+
+# Signing material: never commit certificates, keys, or provisioning profiles
+*.p8
+*.p12
+*.cer
+*.mobileprovision
+*.provisionprofile

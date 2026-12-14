@@ -1,0 +1,887 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "Can't reach %@" : {
+      "localizations" : {
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Няма връзка с %@"
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nije moguće uspostaviti vezu: %@"
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "No es pot connectar amb %@"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nelze se připojit: %@"
+          }
+        },
+        "cy" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Methu cysylltu â %@"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kan ikke få forbindelse til %@"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "%@ ist nicht erreichbar"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Δεν είναι δυνατή η σύνδεση: %@"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Can't reach %@"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "No se puede conectar con %@"
+          }
+        },
+        "et" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ühendust ei saa luua: %@"
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ezin da konektatu: %@"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ei yhteyttä: %@"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Impossible de joindre %@"
+          }
+        },
+        "ga" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ní féidir teagmháil a dhéanamh le %@"
+          }
+        },
+        "gl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Non se pode conectar con %@"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nije moguće uspostaviti vezu: %@"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nem érhető el: %@"
+          }
+        },
+        "is" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ekki næst samband við %@"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Impossibile raggiungere %@"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nepavyksta prisijungti: %@"
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nevar izveidot savienojumu: %@"
+          }
+        },
+        "mk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Не може да се воспостави врска: %@"
+          }
+        },
+        "mt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ma nistgħux naqbdu ma’ %@"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Får ikke kontakt med %@"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kan %@ niet bereiken"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Brak połączenia: %@"
+          }
+        },
+        "pt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Não é possível ligar a %@"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nu se poate stabili conexiunea: %@"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nedá sa pripojiť: %@"
+          }
+        },
+        "sl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Povezave ni mogoče vzpostaviti: %@"
+          }
+        },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nuk mund të lidhet me %@"
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Није могуће успоставити везу: %@"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Det går inte att nå %@"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bağlantı kurulamıyor: %@"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Немає зв’язку: %@"
+          }
+        }
+      }
+    },
+    "Check your connection. This page will open by itself when the site can be reached." : {
+      "localizations" : {
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Проверете връзката си. Тази страница ще се отвори сама, когато сайтът стане достъпен."
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Provjerite vezu. Ova stranica će se sama otvoriti kada web-lokacija bude dostupna."
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Comproveu la connexió. Aquesta pàgina s’obrirà sola quan es pugui accedir al lloc web."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zkontrolujte připojení. Tato stránka se sama otevře, jakmile bude web dostupný."
+          }
+        },
+        "cy" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Gwiriwch eich cysylltiad. Bydd y dudalen hon yn agor ar ei phen ei hun pan fydd modd cyrraedd y wefan."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kontrollér din forbindelse. Siden åbner af sig selv, når webstedet kan nås."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prüfen Sie Ihre Verbindung. Diese Seite öffnet sich von selbst, sobald die Website erreichbar ist."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ελέγξτε τη σύνδεσή σας. Αυτή η σελίδα θα ανοίξει μόνη της όταν ο ιστότοπος είναι διαθέσιμος."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Check your connection. This page will open by itself when the site can be reached."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Compruebe su conexión. Esta página se abrirá sola cuando se pueda acceder al sitio."
+          }
+        },
+        "et" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kontrollige ühendust. See leht avaneb ise, kui sait on kättesaadav."
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Egiaztatu konexioa. Orri hau bere kabuz irekiko da gunea eskuragarri dagoenean."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tarkista yhteytesi. Tämä sivu avautuu itsestään, kun sivustoon saadaan yhteys."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vérifiez votre connexion. Cette page s’ouvrira d’elle-même dès que le site sera accessible."
+          }
+        },
+        "ga" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Seiceáil do nasc. Osclóidh an leathanach seo uaidh féin nuair a bheidh an suíomh ar fáil."
+          }
+        },
+        "gl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Comprobe a súa conexión. Esta páxina abrirase soa cando se poida acceder ao sitio."
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Provjerite vezu. Ova će se stranica sama otvoriti kada web-mjesto bude dostupno."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ellenőrizze a kapcsolatot. Ez az oldal magától megnyílik, amint a webhely elérhető."
+          }
+        },
+        "is" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Athugaðu tenginguna. Þessi síða opnast sjálfkrafa þegar samband næst við vefinn."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Controlli la connessione. Questa pagina si aprirà da sola quando il sito sarà raggiungibile."
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Patikrinkite ryšį. Šis puslapis atsidarys pats, kai svetainė bus pasiekiama."
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pārbaudiet savienojumu. Šī lapa atvērsies pati, kad vietne būs pieejama."
+          }
+        },
+        "mk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Проверете ја врската. Оваа страница ќе се отвори сама кога веб-страницата ќе биде достапна."
+          }
+        },
+        "mt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Iċċekkja l-konnessjoni tiegħek. Din il-paġna tinfetaħ waħedha meta s-sit ikun jista’ jintlaħaq."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kontroller tilkoblingen. Denne siden åpnes av seg selv når nettstedet kan nås."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Controleer uw verbinding. Deze pagina wordt vanzelf geopend zodra de site bereikbaar is."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sprawdź połączenie. Ta strona otworzy się sama, gdy witryna będzie dostępna."
+          }
+        },
+        "pt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Verifique a sua ligação. Esta página abrirá sozinha quando for possível aceder ao site."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Verificați conexiunea. Această pagină se va deschide singură când site-ul va fi accesibil."
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Skontrolujte pripojenie. Táto stránka sa sama otvorí, keď bude web dostupný."
+          }
+        },
+        "sl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Preverite povezavo. Ta stran se bo odprla sama, ko bo spletno mesto dosegljivo."
+          }
+        },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kontrolloni lidhjen tuaj. Kjo faqe do të hapet vetë kur sajti të jetë i arritshëm."
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Проверите везу. Ова страница ће се сама отворити када сајт буде доступан."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kontrollera din anslutning. Sidan öppnas av sig själv när webbplatsen kan nås."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bağlantınızı kontrol edin. Siteye ulaşılabildiğinde bu sayfa kendiliğinden açılacaktır."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Перевірте з’єднання. Ця сторінка відкриється сама, коли сайт стане доступним."
+          }
+        }
+      }
+    },
+    "Try again" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Нов опит"
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pokušaj ponovo"
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Torna-ho a provar"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zkusit znovu"
+          }
+        },
+        "cy" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Rhowch gynnig arall arni"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prøv igen"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Erneut versuchen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Δοκιμάστε ξανά"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Try again"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Reintentar"
+          }
+        },
+        "et" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Proovi uuesti"
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Saiatu berriro"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Yritä uudelleen"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Réessayer"
+          }
+        },
+        "ga" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bain triail eile as"
+          }
+        },
+        "gl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tentar de novo"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pokušaj ponovno"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Újra"
+          }
+        },
+        "is" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Reyna aftur"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Riprova"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bandyti dar kartą"
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Mēģināt vēlreiz"
+          }
+        },
+        "mk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Обиди се повторно"
+          }
+        },
+        "mt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Erġa’ pprova"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prøv igjen"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Opnieuw proberen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Spróbuj ponownie"
+          }
+        },
+        "pt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tentar novamente"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Încercați din nou"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Skúsiť znova"
+          }
+        },
+        "sl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Poskusi znova"
+          }
+        },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Provo përsëri"
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Покушај поново"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Försök igen"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tekrar dene"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Спробувати ще раз"
+          }
+        }
+      }
+    },
+    "What you just did may not have gone through. Check your connection, then check whether it worked before doing it again." : {
+      "localizations" : {
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Последното ви действие може да не е било изпълнено. Проверете връзката си, а след това проверете дали е било изпълнено, преди да го повторите."
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vaša posljednja radnja možda nije izvršena. Provjerite vezu, a zatim provjerite da li je radnja uspjela prije nego što je ponovite."
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "És possible que la vostra última acció no s’hagi completat. Comproveu la connexió i, abans de repetir-la, comproveu si ha funcionat."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vaše poslední akce se možná neprovedla. Zkontrolujte připojení a než ji zopakujete, ověřte, zda se provedla."
+          }
+        },
+        "cy" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Efallai nad yw’r hyn yr ydych newydd ei wneud wedi llwyddo. Gwiriwch eich cysylltiad, yna gwiriwch a lwyddodd cyn ei wneud eto."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Din seneste handling er muligvis ikke gået igennem. Kontrollér din forbindelse, og kontrollér derefter, om den lykkedes, før du gentager den."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ihre letzte Aktion wurde möglicherweise nicht ausgeführt. Prüfen Sie Ihre Verbindung und dann, ob die Aktion erfolgreich war, bevor Sie sie wiederholen."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Η τελευταία σας ενέργεια ίσως δεν ολοκληρώθηκε. Ελέγξτε τη σύνδεσή σας και, πριν την επαναλάβετε, ελέγξτε αν ολοκληρώθηκε."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "What you just did may not have gone through. Check your connection, then check whether it worked before doing it again."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Es posible que su última acción no se haya completado. Compruebe su conexión y, antes de repetirla, compruebe si funcionó."
+          }
+        },
+        "et" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Teie viimane toiming ei pruukinud õnnestuda. Kontrollige ühendust ja seejärel, kas toiming õnnestus, enne kui seda kordate."
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Baliteke egin duzun azken ekintza ez burutu izana. Egiaztatu konexioa, eta gero egiaztatu ekintza burutu den, berriro egin aurretik."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Viimeisin toimintosi ei ehkä onnistunut. Tarkista yhteytesi ja varmista sitten, onnistuiko toiminto, ennen kuin toistat sen."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Votre dernière action n’a peut-être pas fonctionné. Vérifiez votre connexion, puis vérifiez si elle a fonctionné avant de recommencer."
+          }
+        },
+        "ga" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "B’fhéidir nár éirigh leis an rud a rinne tú ar ball. Seiceáil do nasc, agus ansin seiceáil ar éirigh leis sula ndéanann tú arís é."
+          }
+        },
+        "gl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "É posible que a súa última acción non se completase. Comprobe a súa conexión e, antes de repetila, comprobe se funcionou."
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vaša posljednja radnja možda nije izvršena. Provjerite vezu, a zatim provjerite je li radnja uspjela prije nego što je ponovite."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Előfordulhat, hogy az utolsó művelete nem sikerült. Ellenőrizze a kapcsolatot, majd azt is, hogy sikerült-e a művelet, mielőtt megismételné."
+          }
+        },
+        "is" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ekki er víst að síðasta aðgerð þín hafi tekist. Athugaðu tenginguna og síðan hvort aðgerðin tókst áður en þú endurtekur hana."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "La sua ultima azione potrebbe non essere andata a buon fine. Controlli la connessione e, prima di ripeterla, verifichi se ha funzionato."
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Paskutinis jūsų veiksmas galėjo būti neatliktas. Patikrinkite ryšį, o prieš kartodami veiksmą patikrinkite, ar jis pavyko."
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Jūsu pēdējā darbība, iespējams, netika izpildīta. Pārbaudiet savienojumu un pirms darbības atkārtošanas pārbaudiet, vai tā izdevās."
+          }
+        },
+        "mk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Вашето последно дејство можеби не е извршено. Проверете ја врската, а потоа проверете дали дејството успеало пред да го повторите."
+          }
+        },
+        "mt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "L-aħħar azzjoni tiegħek jista’ jkun li ma rnexxietx. Iċċekkja l-konnessjoni tiegħek, imbagħad iċċekkja jekk irnexxietx qabel ma terġa’ tagħmilha."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Det du nettopp gjorde, har kanskje ikke gått gjennom. Kontroller tilkoblingen, og sjekk deretter om det virket før du gjør det på nytt."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Uw laatste actie is mogelijk niet uitgevoerd. Controleer uw verbinding en kijk of de actie is gelukt voordat u deze herhaalt."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ostatnia czynność mogła nie zostać wykonana. Sprawdź połączenie, a przed jej powtórzeniem sprawdź, czy się powiodła."
+          }
+        },
+        "pt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "A sua última ação pode não ter sido concluída. Verifique a sua ligação e, antes de a repetir, confirme se funcionou."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Este posibil ca ultima acțiune să nu fi fost efectuată. Verificați conexiunea, apoi verificați dacă acțiunea a reușit înainte de a o repeta."
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vaša posledná akcia sa možno nevykonala. Skontrolujte pripojenie a skôr než ju zopakujete, overte, či sa vykonala."
+          }
+        },
+        "sl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vaše zadnje dejanje morda ni bilo izvedeno. Preverite povezavo, nato pa pred ponovitvijo preverite, ali je dejanje uspelo."
+          }
+        },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Veprimi juaj i fundit mund të mos jetë kryer. Kontrolloni lidhjen, pastaj kontrolloni nëse veprimi u krye para se ta përsëritni."
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ваша последња радња можда није извршена. Проверите везу, а затим проверите да ли је радња успела пре него што је поновите."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Det du nyss gjorde kanske inte gick igenom. Kontrollera din anslutning och sedan om det lyckades innan du gör om det."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Son işleminiz gerçekleşmemiş olabilir. Bağlantınızı kontrol edin, ardından tekrarlamadan önce işlemin gerçekleşip gerçekleşmediğini kontrol edin."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Можливо, вашу останню дію не виконано. Перевірте з’єднання, а перш ніж повторити дію, перевірте, чи її виконано."
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

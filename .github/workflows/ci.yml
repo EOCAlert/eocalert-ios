@@ -1,0 +1,31 @@
+# Formatting, the build, and the tests on every pull request.
+# Runs scripts/check.sh, the same script you run locally.
+name: ci
+
+# Pull requests only: iPhone apps need a Mac runner, which uses up a private
+# repository's free minutes much faster than Linux.
+on:
+  pull_request:
+
+# Read-only: CI never writes to the repository and needs no secrets, so it
+# also runs safely on pull requests from forks.
+permissions:
+  contents: read
+
+# A new push to the same pull request cancels the run in progress.
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    name: Checks
+    runs-on: macos-26
+    timeout-minutes: 20
+    steps:
+      # Pinned to a commit. To update, look up the newest release's commit.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+
+      - run: scripts/check.sh

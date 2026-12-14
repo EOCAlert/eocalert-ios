@@ -4,3 +4,34 @@ A thin iPhone app for [EOCAlert](https://github.com/EOCAlert/eocalert). It shows
 own EOCAlert site full screen, so new features arrive with the site, without an app update.
 
 The app is optional: EOCAlert also works in any browser.
+
+## Try it in the Simulator
+
+You need a Mac with Xcode 26 or later.
+
+1. Start EOCAlert on your Mac (`scripts/run.sh` in the `eocalert` repository).
+2. Open `EOCAlert.xcodeproj` in Xcode, choose an iPhone simulator, and press **Run**.
+
+In the Simulator, the app opens the site running on your Mac, at `localhost:8000`. If it isn't
+running when the app starts, the app opens the site in its settings instead.
+
+## Settings for your municipality
+
+[`Config/Defaults.xcconfig`](Config/Defaults.xcconfig) holds the site's address, the app's name,
+and its bundle ID. To use your own:
+
+1. In the `Config` folder, copy `Local.xcconfig.example` to `Local.xcconfig`.
+2. Put your values in the copy. Any line you leave out keeps its default.
+3. Build the app again.
+
+Git ignores `Local.xcconfig`, so updating this project never changes it. Keep a backup: every
+update of your app needs the same bundle ID.
+
+## Check your changes
+
+```bash
+scripts/check.sh
+```
+
+It checks the formatting, builds the app, and runs the tests in the Simulator. GitHub runs the same
+script on every pull request.
