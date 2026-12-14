@@ -163,6 +163,8 @@ final class Browser: NSObject {
                     answer.resume(returning: true)
                 })
             topController.present(dialog, animated: true)
+            // Not shown, so nobody can answer: the page would wait forever.
+            if dialog.presentingViewController == nil { answer.resume(returning: false) }
         }
     }
 }
@@ -172,6 +174,8 @@ extension Browser: WKNavigationDelegate {
         _ webView: WKWebView, decidePolicyFor action: WKNavigationAction
     ) async -> WKNavigationActionPolicy {
         guard let site, let url = action.request.url else { return .cancel }
+        // Swiping back to the result of a form would send the form again.
+        if action.navigationType == .formResubmitted { return .cancel }
         let destination = LinkDestination(action, from: webView.url, site: site)
         if destination == .app { return .allow }
         open(url, in: destination)
