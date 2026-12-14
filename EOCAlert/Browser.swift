@@ -137,9 +137,33 @@ final class Browser: NSObject {
 
     /// Opens another site in a sheet over the app; closing it returns to the same page.
     private func openInSheet(_ url: URL) {
-        var presenter = webView.window?.rootViewController
-        while let next = presenter?.presentedViewController { presenter = next }
-        presenter?.present(SFSafariViewController(url: url), animated: true)
+        topController?.present(SFSafariViewController(url: url), animated: true)
+    }
+
+    /// What's in front, for showing something over it.
+    private var topController: UIViewController? {
+        var top = webView.window?.rootViewController
+        while let next = top?.presentedViewController, !next.isBeingDismissed { top = next }
+        return top
+    }
+
+    /// Shows one of the page's own pop-ups. True if the person chose OK.
+    private func showDialog(_ message: String, canCancel: Bool) async -> Bool {
+        guard let topController else { return false }
+        return await withCheckedContinuation { answer in
+            let dialog = UIAlertController(title: nil, message: message, preferredStyle: .alert)
+            if canCancel {
+                dialog.addAction(
+                    UIAlertAction(title: String(localized: "Cancel"), style: .cancel) { _ in
+                        answer.resume(returning: false)
+                    })
+            }
+            dialog.addAction(
+                UIAlertAction(title: String(localized: "OK"), style: .default) { _ in
+                    answer.resume(returning: true)
+                })
+            topController.present(dialog, animated: true)
+        }
     }
 }
 
@@ -197,6 +221,25 @@ extension Browser: WKNavigationDelegate {
 }
 
 extension Browser: WKUIDelegate {
+    // Without these two, a web view shows none of the page's pop-ups and answers
+    // every "Are you sure?" with no, so an alert could silently not be sent.
+
+    /// The page called alert().
+    func webView(
+        _ webView: WKWebView, runJavaScriptAlertPanelWithMessage message: String,
+        initiatedByFrame frame: WKFrameInfo
+    ) async {
+        _ = await showDialog(message, canCancel: false)
+    }
+
+    /// The page called confirm(), as HTMX's hx-confirm does.
+    func webView(
+        _ webView: WKWebView, runJavaScriptConfirmPanelWithMessage message: String,
+        initiatedByFrame frame: WKFrameInfo
+    ) async -> Bool {
+        await showDialog(message, canCancel: true)
+    }
+
     /// A page asked for a new window, but the app has only one. Pages can do this
     /// without a link, so decidePolicyFor may not have seen it.
     func webView(

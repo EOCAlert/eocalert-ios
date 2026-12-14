@@ -23,8 +23,15 @@ struct LinkDestinationTests {
         #expect(destination("https://login.example/next", fromSite: false) == .app)
     }
 
-    @Test(arguments: ["tel:+15555550100", "sms:+15555550100", "mailto:eoc@yourmunicipality.example"])
-    func phoneNumbersAndEmailOpenTheirOwnApps(address: String) {
+    @Test func theWebViewKeepsItsOwnAddresses() {
+        #expect(destination("about:blank") == .app)
+    }
+
+    @Test(arguments: [
+        "tel:+15555550100", "sms:+15555550100", "mailto:eoc@yourmunicipality.example",
+        "maps://?daddr=City+Hall",
+    ])
+    func phoneNumbersEmailAndMapsOpenTheirOwnApps(address: String) {
         #expect(destination(address) == .otherApp)
     }
 }

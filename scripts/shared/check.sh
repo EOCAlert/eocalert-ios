@@ -1,14 +1,15 @@
 #!/usr/bin/env bash
 # Check the project file and formatting, build the app, and run its tests in the Simulator.
-#   scripts/check.sh
+#   scripts/shared/check.sh
 # Run it before pushing. To fix the formatting:
 #   xcrun swift-format format --in-place --recursive EOCAlert EOCAlertTests
 #
-# ALSO RUN BY CI (.github/workflows/ci.yml).
+# ALSO RUN BY CI (.github/workflows/ci.yml): keep it working without
+# Config/Local.xcconfig. Scripts for your computer only go in scripts/ instead.
 set -euo pipefail
-cd "$(dirname "$0")/.."
+cd "$(dirname "$0")/../.."
 
-# Another Simulator: SIMULATOR="iPhone Air" scripts/check.sh
+# Another Simulator: SIMULATOR="iPhone Air" scripts/shared/check.sh
 SIMULATOR="${SIMULATOR:-iPhone 17}"
 
 # Picking a team in Xcode's Signing screen writes it into the shared project.

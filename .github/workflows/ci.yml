@@ -1,5 +1,5 @@
 # Formatting, the build, and the tests on every pull request.
-# Runs scripts/check.sh, the same script you run locally.
+# Runs scripts/shared/check.sh, the same script you run locally.
 name: ci
 
 # Pull requests only: iPhone apps need a Mac runner, which uses up a private
@@ -28,4 +28,4 @@ jobs:
         with:
           persist-credentials: false
 
-      - run: scripts/check.sh
+      - run: scripts/shared/check.sh

@@ -3,7 +3,7 @@
 A thin iPhone app for [EOCAlert](https://github.com/EOCAlert/eocalert). It shows the municipality's
 own EOCAlert site full screen, so new features arrive with the site, without an app update.
 
-The app is optional: EOCAlert also works in any browser.
+It runs on iPads too. The app is optional: EOCAlert also works in any browser.
 
 ## Try it in the Simulator
 
@@ -30,7 +30,7 @@ update of your app needs the same bundle ID.
 ## Check your changes
 
 ```bash
-scripts/check.sh
+scripts/shared/check.sh
 ```
 
 It checks the formatting, builds the app, and runs the tests in the Simulator. GitHub runs the same

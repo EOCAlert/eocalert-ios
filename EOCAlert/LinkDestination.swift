@@ -13,10 +13,10 @@ enum LinkDestination {
             // Redirects stay in the app, so signing in through another site
             // (such as Microsoft) can come back.
             self = !site.contains(url) && fromSite && isTapped ? .sheet : .app
-        case "tel", "sms", "mailto":
-            self = .otherApp
-        default:
+        case nil, "about", "blob", "data", "javascript":
             self = .app  // the web view's own addresses, such as about:blank
+        default:
+            self = .otherApp  // such as tel:, sms:, mailto:, and maps:
         }
     }
 
