@@ -6,7 +6,7 @@
 EOCALERT_HOST = alerts.yourmunicipality.example
 
 // The app is called EOCAlert unless you change it here. Keep it short, about
-// 10 characters, such as "VC EOC": iPhones cut off longer names under the icon.
+// 10 characters, such as "My EOC": iPhones cut off longer names under the icon.
 // APP_NAME = EOCAlert
 
 // Usually your domain name backwards. Never change it once the app is on phones.
