@@ -64,15 +64,18 @@ final class Browser: NSObject {
 
     /// From the offline screen: its button, and its own regular attempts.
     func tryAgain() async {
-        // In the Simulator, the local site may have started after the app.
-        if site == .configured {
-            let current = await Site.current()
-            if current != .configured, site == .configured, screen == .offline {
-                site = current
-                load(current.home)
-                return
+        #if targetEnvironment(simulator)
+            // The local site may have started after the app.
+            if site == .configured {
+                let current = await Site.current()
+                // Checked again: the button and a regular attempt can overlap.
+                if current != .configured, site == .configured, screen == .offline {
+                    site = current
+                    load(current.home)
+                    return
+                }
             }
-        }
+        #endif
         guard screen == .offline, !webView.isLoading, let url = failedURL ?? site?.home else { return }
         load(url)
     }
