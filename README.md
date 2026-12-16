@@ -13,7 +13,8 @@ You need a Mac with Xcode 26 or later.
 2. Open `EOCAlert.xcodeproj` in Xcode, choose an iPhone simulator, and press **Run**.
 
 In the Simulator, the app opens the site running on your Mac, at `localhost:8000`. If it isn't
-running, the app tries the site in its settings instead, and opens yours once you start it.
+running, the app tries the site in its settings instead. If it can't reach that one either, it opens
+yours as soon as you start it.
 
 ## Settings for your municipality
 
