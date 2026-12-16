@@ -3,7 +3,7 @@ import SwiftUI
 /// Shown when the site can't be reached and there's no page to show. Keeps
 /// trying by itself, so it goes away when the connection, or the site, is back.
 struct OfflineView: View {
-    let tryAgain: () -> Void
+    let tryAgain: () async -> Void
 
     var body: some View {
         ZStack {
@@ -15,7 +15,7 @@ struct OfflineView: View {
                         .font(.title2.bold())
                     Text("Check your connection. This page will open by itself when the site can be reached.")
                         .foregroundStyle(.secondary)
-                    Button("Try again", action: tryAgain)
+                    Button("Try again") { Task { await tryAgain() } }
                         .buttonStyle(.borderedProminent)
                         .controlSize(.large)
                         .tint(.brand)
@@ -30,7 +30,7 @@ struct OfflineView: View {
         .task {
             while !Task.isCancelled {
                 try? await Task.sleep(for: .seconds(5))
-                tryAgain()
+                await tryAgain()
             }
         }
     }
