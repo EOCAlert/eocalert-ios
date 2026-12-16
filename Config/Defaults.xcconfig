@@ -1,7 +1,7 @@
 // The app's settings, read by Xcode when it builds the app.
 //
-// Don't edit this file for one municipality. Copy Local.xcconfig.example to
-// Local.xcconfig and put your values there: they replace the ones below.
+// Don't edit this file for one municipality. Copy the Local.example
+// folder to Local and put your values there: they replace the ones below.
 
 // The site the app opens: its name only, without https:// (always used).
 EOCALERT_HOST = eocalert.example.org
@@ -16,4 +16,4 @@ BUNDLE_ID = org.eocalert.app
 DEVELOPMENT_TEAM =
 
 // Keep this last, so local values win. The "?" means the file is optional.
-#include? "Local.xcconfig"
+#include? "../Local/Settings.xcconfig"

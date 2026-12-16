@@ -1,6 +1,6 @@
-// Your municipality's values. Copy this file to Local.xcconfig, in this same
-// folder, and edit the copy. Git ignores the copy, so keep a backup of it.
-// Delete any line you don't need: Defaults.xcconfig fills in the rest.
+// Your municipality's values. Copy this whole folder, name the copy Local, and
+// edit the file there. Git ignores the Local folder, so keep a backup of it.
+// Delete any line you don't need: Config/Defaults.xcconfig fills in the rest.
 
 // Your site's name only, without https://
 EOCALERT_HOST = alerts.yourmunicipality.example

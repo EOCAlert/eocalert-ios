@@ -40,7 +40,7 @@ struct ContentView: View {
     }
 }
 
-/// The name under the app's icon (APP_NAME in Config/*.xcconfig).
+/// The name under the app's icon (APP_NAME in Config or Local).
 let appName = Bundle.main.object(forInfoDictionaryKey: "CFBundleDisplayName") as? String ?? "EOCAlert"
 
 private struct WebView: UIViewRepresentable {
