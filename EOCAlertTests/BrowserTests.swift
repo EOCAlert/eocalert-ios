@@ -22,16 +22,23 @@ struct BrowserTests {
     }
 
     @Test func showsTheOfflineScreenWhenThereIsNoPage() {
-        browser.couldNotOpen(nil)
+        browser.couldNotOpen(nil, isForm: false)
         #expect(browser.screen == .offline)
-        #expect(!browser.pageFailed)
+        #expect(!browser.formMayHaveFailed)
     }
 
-    @Test func keepsThePageAndWarnsWhenTheNextOneFails() {
+    @Test func showsTheOfflineScreenWhenTheNextPageFails() {
         browser.showPage()
-        browser.couldNotOpen(nil)
+        browser.couldNotOpen(nil, isForm: false)
+        #expect(browser.screen == .offline)
+        #expect(!browser.formMayHaveFailed)
+    }
+
+    @Test func keepsThePageAndWarnsWhenAFormFails() {
+        browser.showPage()
+        browser.couldNotOpen(nil, isForm: true)
         #expect(browser.screen == .page)
-        #expect(browser.pageFailed)
+        #expect(browser.formMayHaveFailed)
     }
 
     @Test func keepsThePageAfterAShortAbsence() {

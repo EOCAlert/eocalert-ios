@@ -25,8 +25,8 @@ final class Browser: NSObject {
     }
 
     private(set) var screen = Screen.splash
-    /// A page failed to open while another one is still showing.
-    var pageFailed = false
+    /// The person just sent a form, and it may or may not have gone through.
+    var formMayHaveFailed = false
 
     @ObservationIgnored private(set) var site: Site?
     @ObservationIgnored private var leftAt: Date?
@@ -34,6 +34,10 @@ final class Browser: NSObject {
     @ObservationIgnored private var timer: Task<Void, Never>?
     /// The page that couldn't be opened, for "Try again".
     @ObservationIgnored private var failedURL: URL?
+    /// A form was sent, and no page has come back yet.
+    @ObservationIgnored private var isSendingForm = false
+    /// The page now arriving is the answer to a form.
+    @ObservationIgnored private var isFormAnswer = false
 
     @ObservationIgnored private(set) lazy var webView: WKWebView = {
         let configuration = WKWebViewConfiguration()
@@ -99,7 +103,7 @@ final class Browser: NSObject {
         after(seconds: 20) {
             guard self.screen == .splash else { return }
             self.webView.stopLoading()
-            self.couldNotOpen(url)
+            self.couldNotOpen(url, isForm: false)
         }
     }
 
@@ -118,25 +122,26 @@ final class Browser: NSObject {
         screen = .page
     }
 
-    func couldNotOpen(_ url: URL?) {
+    func couldNotOpen(_ url: URL?, isForm: Bool) {
         timer?.cancel()
-        if screen == .page {
-            // Keep the page, and anything typed in it, but never fail silently:
-            // the person must know that what they just did may not have worked.
-            pageFailed = true
+        isSendingForm = false
+        if isForm, screen == .page {
+            // Keep the page, and anything typed in it. Never send the form again by
+            // itself, which could send an alert twice: the person must check first.
+            formMayHaveFailed = true
         } else {
             failedURL = url
             screen = .offline
         }
     }
 
-    private func navigationFailed(_ error: any Error) {
+    private func navigationFailed(_ error: any Error, isForm: Bool) {
         let error = error as NSError
         // Stopped by the person, by a newer page, or by this app: nothing failed.
         let isCancelled = error.domain == NSURLErrorDomain && error.code == NSURLErrorCancelled
         let isInterrupted = error.domain == "WebKitErrorDomain" && error.code == 102
         guard !isCancelled, !isInterrupted else { return }
-        couldNotOpen(error.userInfo[NSURLErrorFailingURLErrorKey] as? URL)
+        couldNotOpen(error.userInfo[NSURLErrorFailingURLErrorKey] as? URL, isForm: isForm)
     }
 
     private func open(_ url: URL, in destination: LinkDestination) {
@@ -189,7 +194,13 @@ extension Browser: WKNavigationDelegate {
         // Swiping back to the result of a form would send the form again.
         if action.navigationType == .formResubmitted { return .cancel }
         let destination = LinkDestination(action, from: webView.url, site: site)
-        if destination == .app { return .allow }
+        if destination == .app {
+            // Stays true through a redirect, and until a page arrives or fails.
+            if action.targetFrame?.isMainFrame == true, action.request.httpMethod != "GET" {
+                isSendingForm = true
+            }
+            return .allow
+        }
         open(url, in: destination)
         return .cancel
     }
@@ -201,11 +212,13 @@ extension Browser: WKNavigationDelegate {
         guard response.isForMainFrame, let http = response.response as? HTTPURLResponse,
             (502...504).contains(http.statusCode)
         else { return .allow }
-        couldNotOpen(http.url)
+        couldNotOpen(http.url, isForm: isSendingForm)
         return .cancel
     }
 
     func webView(_ webView: WKWebView, didCommit navigation: WKNavigation!) {
+        isFormAnswer = isSendingForm
+        isSendingForm = false
         // The page has started to arrive. If part of it hangs, show what there is
         // instead of waiting for didFinish.
         after(seconds: 5) { self.showPage() }
@@ -219,13 +232,13 @@ extension Browser: WKNavigationDelegate {
         _ webView: WKWebView, didFailProvisionalNavigation navigation: WKNavigation!,
         withError error: any Error
     ) {
-        navigationFailed(error)
+        navigationFailed(error, isForm: isSendingForm)
     }
 
     func webView(
         _ webView: WKWebView, didFail navigation: WKNavigation!, withError error: any Error
     ) {
-        navigationFailed(error)
+        navigationFailed(error, isForm: isFormAnswer)
     }
 
     /// iOS can throw away a page in the background to free memory, leaving it blank.

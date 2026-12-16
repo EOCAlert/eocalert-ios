@@ -20,7 +20,7 @@ struct ContentView: View {
             }
         }
         .animation(.easeOut(duration: 0.3), value: browser.screen)
-        .alert("Can't reach \(appName)", isPresented: $browser.pageFailed) {
+        .alert("Can't reach \(appName)", isPresented: $browser.formMayHaveFailed) {
             Button("OK") {}
         } message: {
             Text(
