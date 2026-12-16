@@ -37,7 +37,8 @@ struct Site: Equatable {
         static let local = Site(home: URL(string: "http://localhost:8000/")!)
 
         /// In the Simulator: the local site if it's running, otherwise the configured one.
-        /// Checked each time the app starts. Builds for real phones don't contain this.
+        /// Checked when the app starts, and at each new attempt to open the site.
+        /// Builds for real phones don't contain this.
         static func current() async -> Site {
             let icon = local.home.appending(path: "static/app_icon.svg")
             var request = URLRequest(url: icon, timeoutInterval: 5)
