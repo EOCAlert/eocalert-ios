@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
 	<!-- Merged with the rest of the Info.plist, which Xcode generates from the build settings. -->
-	<!-- From Config/*.xcconfig; read by Site.swift. -->
+	<!-- From Config or Local; read by Site.swift. -->
 	<key>EOCAlertHost</key>
 	<string>$(EOCALERT_HOST)</string>
 	<!-- What iOS shows the instant the app opens. SplashView matches it. -->

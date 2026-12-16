@@ -18,7 +18,7 @@ struct SiteTests {
         #expect(Site(host: host) == nil)
     }
 
-    /// Fails if Config/Local.xcconfig has a mistake in the address.
+    /// Fails if Local/Settings.xcconfig has a mistake in the address.
     @Test func thisBuildHasAValidSite() {
         #expect(Site.configured.home.scheme == "https")
     }

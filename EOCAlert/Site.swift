@@ -15,7 +15,7 @@ struct Site: Equatable {
         self.home = home
     }
 
-    /// The site set in Config/*.xcconfig when the app was built.
+    /// The site set in Config or Local when the app was built.
     static let configured: Site = {
         let host = Bundle.main.object(forInfoDictionaryKey: "EOCAlertHost") as? String ?? ""
         guard let site = Site(host: host) else {

@@ -20,7 +20,7 @@
 		E0CA00000000000000000005 /* EOCAlert.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = EOCAlert.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		E0CA00000000000000000006 /* EOCAlertTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = EOCAlertTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		E0CA00000000000000000007 /* Defaults.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Defaults.xcconfig; sourceTree = "<group>"; };
-		E0CA00000000000000000008 /* Local.xcconfig.example */ = {isa = PBXFileReference; lastKnownFileType = text; path = Local.xcconfig.example; sourceTree = "<group>"; };
+		E0CA00000000000000000008 /* Settings.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Settings.xcconfig; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -71,6 +71,7 @@
 			isa = PBXGroup;
 			children = (
 				E0CA0000000000000000000D /* Config */,
+				E0CA00000000000000000010 /* Local.example */,
 				E0CA0000000000000000000A /* EOCAlert */,
 				E0CA0000000000000000000B /* EOCAlertTests */,
 				E0CA0000000000000000000E /* Products */,
@@ -81,9 +82,16 @@
 			isa = PBXGroup;
 			children = (
 				E0CA00000000000000000007 /* Defaults.xcconfig */,
-				E0CA00000000000000000008 /* Local.xcconfig.example */,
 			);
 			path = Config;
+			sourceTree = "<group>";
+		};
+		E0CA00000000000000000010 /* Local.example */ = {
+			isa = PBXGroup;
+			children = (
+				E0CA00000000000000000008 /* Settings.xcconfig */,
+			);
+			path = Local.example;
 			sourceTree = "<group>";
 		};
 		E0CA0000000000000000000E /* Products */ = {

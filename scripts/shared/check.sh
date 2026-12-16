@@ -5,7 +5,7 @@
 #   xcrun swift-format format --in-place --recursive EOCAlert EOCAlertTests
 #
 # ALSO RUN BY CI (.github/workflows/ci.yml): keep it working without
-# Config/Local.xcconfig. Scripts for your computer only go in scripts/ instead.
+# the Local folder. Scripts for your computer only go in scripts/ instead.
 set -euo pipefail
 cd "$(dirname "$0")/../.."
 
@@ -15,7 +15,7 @@ SIMULATOR="${SIMULATOR:-iPhone 17}"
 # Picking a team in Xcode's Signing screen writes it into the shared project.
 if grep -n "DEVELOPMENT_TEAM" EOCAlert.xcodeproj/project.pbxproj; then
   echo "Your Apple team ID is in the project file. Remove the lines above, and set" >&2
-  echo "DEVELOPMENT_TEAM in Config/Local.xcconfig instead (Git ignores that file)." >&2
+  echo "DEVELOPMENT_TEAM in Local/Settings.xcconfig instead (Git ignores that folder)." >&2
   exit 1
 fi
 

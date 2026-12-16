@@ -1,8 +1,8 @@
 # macOS
 .DS_Store
 
-# This municipality's own values (copy Config/Local.xcconfig.example)
-Config/Local.xcconfig
+# This municipality's own files (copy the Local.example folder)
+/Local/
 
 # Xcode build output
 DerivedData/

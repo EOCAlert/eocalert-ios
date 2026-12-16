@@ -20,12 +20,12 @@ running when the app starts, the app opens the site in its settings instead.
 [`Config/Defaults.xcconfig`](Config/Defaults.xcconfig) holds the site's address, the app's name,
 and its bundle ID. To use your own:
 
-1. In the `Config` folder, copy `Local.xcconfig.example` to `Local.xcconfig`.
-2. Put your values in the copy. Any line you leave out keeps its default.
+1. Copy the `Local.example` folder and name the copy `Local`.
+2. Put your values in `Local/Settings.xcconfig`. Any line you leave out keeps its default.
 3. Build the app again.
 
-Git ignores `Local.xcconfig`, so updating this project never changes it. Keep a backup: every
-update of your app needs the same bundle ID.
+Everything in `Local` is yours. Git ignores that folder, so pulling a new version of this project
+never changes it. Keep a backup: every update of your app needs the same bundle ID.
 
 ## Check your changes
 
