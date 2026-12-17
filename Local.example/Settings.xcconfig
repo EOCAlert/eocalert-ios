@@ -9,7 +9,9 @@ EOCALERT_HOST = alerts.yourmunicipality.example
 // 10 characters, such as "My EOC": iPhones cut off longer names under the icon.
 // APP_NAME = EOCAlert
 
-// Usually your domain name backwards. Never change it once the app is on phones.
+// The app's unique ID. Use your own, usually your domain name backwards: Apple
+// won't let you sign an app with org.eocalert.app, which is the project's own.
+// Never change it once the app is on phones.
 BUNDLE_ID = example.yourmunicipality.eocalert
 
 // Your Apple team's ID: 10 letters and digits, at developer.apple.com/account
