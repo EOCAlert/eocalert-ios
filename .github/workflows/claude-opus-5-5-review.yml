@@ -66,6 +66,11 @@ jobs:
             EOCAlert site full screen. Features belong in the site, not here. Read
             README.md first, and CLAUDE.md if there is one.
 
+            Simplicity comes first: municipal developers must be able to read and
+            maintain this code, and the EOCAlert book must be able to describe it.
+            Don't suggest guards for rare cases; prefer a one-line note or a warning.
+            Point out code that could be shorter or simpler, and code that's growing.
+
             Focus on:
               - Thin shell: logic, screens, or data that belong in the site instead
               - Security: secrets or signing files in the repo, JavaScript bridges that
