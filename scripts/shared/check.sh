@@ -19,7 +19,17 @@ if grep -n "DEVELOPMENT_TEAM" EOCAlert.xcodeproj/project.pbxproj; then
   exit 1
 fi
 
+# xcrun swift-format lint: report formatting that doesn't follow the rules.
+#   --strict                 count warnings as failures
+#   --recursive              every file in these folders
+#   EOCAlert EOCAlertTests   the app's and the tests' folders
 (set -x; xcrun swift-format lint --strict --recursive EOCAlert EOCAlertTests)
+# xcodebuild test: build the app, and run its tests in the Simulator.
+#   -quiet                   print only warnings and errors
+#   -project                 the Xcode project
+#   -scheme EOCAlert         what to build and test
+#   -destination             which Simulator to run on
+#   -derivedDataPath build   keep the build in ./build, not Xcode's shared folder
 (set -x; xcodebuild test -quiet \
   -project EOCAlert.xcodeproj -scheme EOCAlert \
   -destination "platform=iOS Simulator,name=$SIMULATOR" \
