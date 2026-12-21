@@ -37,6 +37,13 @@ scripts/shared/check.sh
 It checks the formatting, builds the app, and runs the tests in the Simulator. GitHub runs the same
 script on every pull request.
 
+## Maintainer
+
+EOCAlert is maintained by John Borchert (john@johnborchert.com).
+
+To report a security problem, use **Report a vulnerability** in this repository's Security tab, not
+email or a public issue.
+
 ## License
 
 [Apache 2.0](LICENSE)
