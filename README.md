@@ -39,11 +39,12 @@ script on every pull request.
 
 ## Maintainer
 
-EOCAlert is maintained by John Borchert (john@johnborchert.com).
+EOCAlert is maintained by John Borchert (john@johnborchert.com). Issues are welcome; see
+[CONTRIBUTING](CONTRIBUTING.md).
 
 To report a security problem, use **Report a vulnerability** in this repository's Security tab, not
 email or a public issue.
 
 ## License
 
-[Apache 2.0](LICENSE)
+[Apache 2.0](LICENSE). Copies keep the [NOTICE](NOTICE) file.
