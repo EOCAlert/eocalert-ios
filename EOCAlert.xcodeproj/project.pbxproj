@@ -71,7 +71,7 @@
 			isa = PBXGroup;
 			children = (
 				E0CA0000000000000000000D /* Config */,
-				E0CA00000000000000000010 /* Local.example */,
+				E0CA00000000000000000010 /* local-ios.example */,
 				E0CA0000000000000000000A /* EOCAlert */,
 				E0CA0000000000000000000B /* EOCAlertTests */,
 				E0CA0000000000000000000E /* Products */,
@@ -86,12 +86,12 @@
 			path = Config;
 			sourceTree = "<group>";
 		};
-		E0CA00000000000000000010 /* Local.example */ = {
+		E0CA00000000000000000010 /* local-ios.example */ = {
 			isa = PBXGroup;
 			children = (
 				E0CA00000000000000000008 /* Settings.xcconfig */,
 			);
-			path = Local.example;
+			path = "local-ios.example";
 			sourceTree = "<group>";
 		};
 		E0CA0000000000000000000E /* Products */ = {

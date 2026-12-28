@@ -5,7 +5,7 @@
 #   xcrun swift-format format --in-place --recursive EOCAlert EOCAlertTests
 #
 # ALSO RUN BY CI (.github/workflows/ci.yml): keep it working without
-# the Local folder. Scripts for your computer only go in scripts/ instead.
+# the local-ios folder. Scripts for your computer only go in scripts/ instead.
 
 # set: how bash runs this script.
 #   -e            stop at the first command that fails
@@ -22,7 +22,7 @@ SIMULATOR="${SIMULATOR:-iPhone 17}"
 #   -n   show the line numbers, so the lines are easy to find and remove
 if grep -n "DEVELOPMENT_TEAM" EOCAlert.xcodeproj/project.pbxproj; then
   echo "Your Apple team ID is in the project file. Remove the lines above, and set" >&2
-  echo "DEVELOPMENT_TEAM in Local/Settings.xcconfig instead (Git ignores that folder)." >&2
+  echo "DEVELOPMENT_TEAM in local-ios/Settings.xcconfig instead (Git ignores that folder)." >&2
   exit 1
 fi
 

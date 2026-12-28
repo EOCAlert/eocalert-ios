@@ -75,7 +75,7 @@ jobs:
             so don't suggest removing these comments.
 
             Customizing comes next: everything that differs for one municipality
-            lives in Local/, so pulls of new versions stay free of conflicts. Flag
+            lives in local-ios/, so pulls of new versions stay free of conflicts. Flag
             changes that would make a municipality edit any other file.
 
             Focus on:
