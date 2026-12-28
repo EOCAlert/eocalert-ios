@@ -1,8 +1,8 @@
 # macOS
 .DS_Store
 
-# This municipality's own files (copy the Local.example folder)
-/Local/
+# This municipality's own files (copy the local-ios.example folder)
+/local-ios/
 
 # Xcode build output
 DerivedData/
